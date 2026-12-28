@@ -1,13 +1,10 @@
-Bienvenue sur mon blog ! Ici, je mets en lumière les jeunes qui font bouger la tech en Côte d'Ivoire et en Afrique.
 ---
 layout: home
+title: Bienvenue 👋
+list_title: Portraits
 ---
 
----
-layout: post
-title: "Portrait n°1 : [Aziz Amadou Kamagaté]"
----
+Ici, je mets en lumière les jeunes qui révolutionnent la tech en Côte d'Ivoire et en Afrique.
 
-![Affiche du portrait n°1](/assets/portrait N1.png)
-
+<a href="{{ site.posts.last.url }}"><img src="/assets/portrait N1.png" alt="Portrait n°1 : Aziz Amadou Kamagaté" width="280"></a>
 

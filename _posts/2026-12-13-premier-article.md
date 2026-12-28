@@ -1,6 +1,8 @@
+Bienvenue sur mon blog ! Ici, je mets en lumière les jeunes qui font bouger la tech en Côte d'Ivoire et en Afrique.
 ---
 layout: post
-title: "Mon premier article"
+title: "Portrait n°1 : [Aziz Amadou Kamagaté]"
 ---
 
-Bienvenue sur mon blog ! Ici, je mets en lumière les jeunes qui font bouger la tech en Côte d'Ivoire et en Afrique.
+![Affiche du portrait n°1](/assets/portrait N1.png)
+

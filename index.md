@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Bienvenue 👋
+title: Bienvenue 
 list_title: Portraits
 ---
 
